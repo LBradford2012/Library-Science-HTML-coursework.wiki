@@ -64,35 +64,7 @@ Welcome to the Library-Science-HTML-coursework wiki!
 </svg>
 
 <div>
-  <p> Click the button for the webpage creator's name. </p>
-</div>
-<p id="demo2" onclick "namech()" > <p>
-<script >
-function colorch()
-{
-
-document.getElementById("demo3").style.color = "red"; }
-const person = {firstPage: "Home", lastPage: "Page"};
-
-function namech()
-{
-document.getElementById("demo2").innerHTML = person;
-document.getElementById("demo2").innerHTML = person["firstPage"]+ " " + person["lastPage"]; 
-return person;
-
-}
-document.getElementById("demo2").innerHTML = namech();
-</script>
-<button type="button" onclick=namech() >What page is this?</button>
-
-<p id="demo2"></p>
-
-<script>
-function toCelsius(f) {
-  return (5/9) * (f-32);
-}
-document.getElementById("demo2").innerHTML = " ";
-</script>
+ 
 
 <a href="https://studio.code.org/projects/applab/cx43OccWIX41DsANK-cttvSK42tL6ZiajyTCS78YPho">My App</a>
  
