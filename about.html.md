@@ -21,10 +21,9 @@
 
 <h2> About </h2>
 
- <img src="lynn.jpg" alt="Picture of Lynn" >
 <p> I have a Bachelor's Degree in Mathematics, which included Calculus, Number Theory, and Statistics. I took several education classes, including Sheltered English Immersion ,as part of my BA program. I like to read YA books. My favorite book series is Goosebumps. This is my second to last library class. My favorite style of painting is impressionism. </p>
 <p> Below, is a public domain impressionist ocean painting by Monet. (I like to visit museums and look up old paintings. Impressionism is my favorite style of painting.) </p>
-<img src="monet.jpg" alt="Public domain impressionist ocean painting by Monet">
+<a href="https://commons.wikimedia.org/wiki/File:Edouard_Manet,_Steamboat_Leaving_Boulogne,_1864_(4803032500).jpg"> Impressionist Painting by Edouard Manet</a>
 
 <h4> Topics I learned for my BA: </h4>
 <ul>
@@ -33,10 +32,10 @@
 <li> Newton's Method</li> 
 <li> Euclidean Geometry </li> 
 </ul>
-  <a href="https://docs.google.com/document/d/1eWQxiCQOsv_sWzZMAzhPrOJ3IllJxjf2IBkj88coiuc/edit?usp=sharing" >My BA Math Portfolio</a>  
+  
 
 
-<p> Public domain image. image https://commons.wikimedia.org/wiki/File:Edouard_Manet,_Steamboat_Leaving_Boulogne,_1864_(4803032500).jpg</p> 
+<p> Public domain image. image </p> 
 <h4> My work experience and general skills include: </h4>
 <ul>
 <li> Mathematics tutoring </li>
@@ -58,7 +57,6 @@
 <li> Understanding of Public Domain</li>
 <li> Understanding of Library Ethics </li> 
 </ul>
-<img src="starlynn.jpg" alt="Photo taken at a van Gogh at the Springfield Museums">
 <h4> My hobbies </h4>
 <ul> 
 <li> Origami </li>
@@ -66,9 +64,6 @@
 <li> Creative Writing </li>
 <li> Drawing </li>
 </ul>
-
-
-<img src="crane.jpg" alt="Origami crane (photo taken by Lynn)">
 
 
     </div>
