@@ -57,18 +57,10 @@ Our mission is to provide staff support for young adults’ school and interest 
     <td>370,000</td>
     <td>365,000</td>
     <td>-5000</td>
-	<td> -13.5 </td> 
+    <td> -13.5 </td> 
    
   </tr >
-   <tr>
-    <td>Young Adult Grant</td>
-    <td>1000</td>
-    <td>1000</td>
-    <td>1000</td>
-    <td>0</td>
-   <td>0</td>
-  </tr >
- <tr>
+<tr>
     <td>Donations</td>
     <td>50</td>
     <td>49</td>
@@ -76,9 +68,7 @@ Our mission is to provide staff support for young adults’ school and interest 
     <td>-1</td>
     <td>-2</td>
   </tr >
-    </th>
-  </tr>
-<tr>
+   
      <tr>
     <td>Young Adult Grant</td>
     <td>1000</td>
@@ -100,17 +90,17 @@ Our mission is to provide staff support for young adults’ school and interest 
   </tr >
   
      <tr>
-     <td>Staff</td>
+    <td>Staff</td>
     <td>219,600</td>
     <td>219,600</td>
     <td>219,600</td>
     <td>0</td>
    <td>0</td>
    
-  </tr >
+  </tr>
   
      <tr>
-     <td>Other </td>
+    <td>Other</td>
     <td>20,200</td>
     <td>18,000</td>
     <td>18,300</td>
@@ -146,14 +136,16 @@ Our mission is to provide staff support for young adults’ school and interest 
 <td> 540 </td>
 <td> 3% </td>
 </tr>
+
 <tr> 
+
 <td>Total Expenses </td>
 <td> 371,050 </td>
 <td>365,999 </td>
 <td>366,000 </td>
 <td>1680 </td>
 <td> 5.80% </td>
-<tr>
+</tr>
   </table>
 
 
