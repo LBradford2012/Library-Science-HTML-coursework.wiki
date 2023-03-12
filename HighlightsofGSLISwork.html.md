@@ -11,6 +11,7 @@
  
 </div>
 <div class="topnav">
+  <a href="Home">My Homepage</a>
   <a href="about.html">About </a>
   <a href="labs.html">My Labs</a>
   <a href="HighlightsofGSLISwork.html">Highlights of GSLIS Work</a>
