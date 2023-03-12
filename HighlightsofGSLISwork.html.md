@@ -39,9 +39,10 @@ Professor Cindy Lunghofer
 Feb. 14, 2022
 
 Our mission is to provide staff support for young adults’ school and interest research, to provide access to computers and other technology, to provide tween and teen programs, and to help tweens and teens become successful, lifelong learners. The Young Adult (Y.A.) program provides tutoring and summer reading materials to advance Y.A.s’ education, improve high school graduation rates, and improve chances of college acceptance. We also provide a GED online program to support teens. The Y.A. program stimulates young adults' imaginations through technology and programs.
+
 <table >
 
-  <tr >
+  <tr>
     <th>Revenue Source</th>
     <th>2021 Budget</th>
     <th>2021 Projected</th>
