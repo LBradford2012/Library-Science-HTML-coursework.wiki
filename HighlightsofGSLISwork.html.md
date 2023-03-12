@@ -89,9 +89,12 @@ Our mission is to provide staff support for young adults’ school and interest 
   </tr >
   
      <tr>
-<td> </td>
-<td> </td>
-<td> </td>
+<td> Staff </td>
+<td>219,600 </td>
+<td> 219,600</td>
+<td> 219,600</td>
+<td> 0</td>
+<td> 0</td>
 </tr>
   
      <tr>
