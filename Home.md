@@ -13,7 +13,6 @@ Welcome to the Library-Science-HTML-coursework wiki!
 </div>
 
 <div class="topnav">
-  <a href="index2.html">My Homepage</a>
   <a href="about.html">About </a>
   <a href="labs.html">My Labs</a>
   <a href="HighlightsofGSLISwork.html">Highlights of GSLIS Work</a>
