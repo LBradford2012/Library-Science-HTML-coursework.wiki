@@ -20,37 +20,15 @@
 </head>
  
 
-
-
-
-
 <h2> Highlights of GSLIS Work</h2>
 
-<p> Recommendation</p>
 
-<p id="demo4"></p>
-
-<script>
-
-
-
-
-function sug()
-{
-
-var greeting;
-greeting= "Additional Links";
-
-document.getElementById("demo4").innerHTML = "Check out " + greeting;};
-
-</script>
- <button type="button" onclick= sug() > Want a suggestion? </button>
   <h3> Point of View in “The Three Little Pigs” </h3>
  <p> Summary: This is a lesson about bias and point of view using "The Three Little Pigs." Grade 4 students will complete a Venn Diagram and answer questions relating to the material. One challenge in creating this lesson was finding sources that explained bias in a way that younger kids could understand. Many lateral reading or bias videos included large words intended for high school or college students. I felt that some videos designed for kids about bias were unclear. Point of view is easier to explain for younger audiences and fits best with the story. The three little pigs lesson plan had a different Venn Diagram, but had explained vocabulary rather than bias, which didn’t fit with my lesson. This lesson could also be expanded to the author’s purpose or “a fill in the blanks” with positive and negative words. Cognitive Learning Theory most influenced my choice of instruction. 
 The students are organizing ideas into groups using Venn Diagrams, which provides scaffolding that best fits with cognitive Learning theory. I think that using stories provides students with concrete events and descriptions. I also think that fourth grade students would be more familiar with fairy tales than articles, which is the typical resource in lateral reading. I think that the part where students work in groups to find negative and positive descriptions is the most student- centered. I am most curious about what ideas students will focus on when they make the Venn Diagrams. I think that they will focus more on actions than adjectives as they are reading, but I want to let them choose which words to focus on while they recognize bias.   </p>  
 
 
-<button class="accordion">Click for more information  </button>
+
 <div class="panel">
   
 
@@ -180,7 +158,7 @@ Lesson closure/Wrap-up (Second leg of teaching tripod – How will they learn?):
 5 minutes Exit Ticket: Based on our discussions, why is point of view important in a story?
 <br>
 <br>
-5 minute  or less activity that asks learners to reflect on their learning of the SLOs. This could be an exit ticket, quiz, a few discussion questions, short reflection, etc. This is not another instructional activity, this is a short activity where they reflect on their learning that took place during the instruction. The lesson closure is not when they practice what the teacher taught them. Practice is an instructional activity. They should reflect on what they learned. 
+5 minute or less activity that asks learners to reflect on their learning of the SLOs. This could be an exit ticket, quiz, a few discussion questions, short reflection, etc. This is not another instructional activity, this is a short activity where they reflect on their learning that took place during the instruction. The lesson closure is not when they practice what the teacher taught them. Practice is an instructional activity. They should reflect on what they learned. 
 
 <br>
 <br>
@@ -280,7 +258,7 @@ List any references not included in resources and materials. If you got some ide
 <p>
 <h3> Budget Proposal Example </h3>
 <p> Summary: This project was to make an example of a budget proposal with a focus on the young adult department from LSC 502. This included making tables, charts, and proposal information. Note: This is not based on real data, but is based on real principles of budget design.</p>
-<button class="accordion">Click for more information  </button>
+
 <div class="panel">
 <p> Lynn Bradford
 SPRING 1 2022
@@ -298,11 +276,11 @@ Our mission is to provide staff support for young adults’ school and interest 
     <th>2021 Projected</th>
     <th>2022 Budget</th>
     <th>Change ($)</th>
-	<th> Change (%) </th>
+    <th> Change (%) </th>
    
   </tr>
   <tr>
-    <td>Yearly City Fund (divided by five for the library departments)</td>
+    <td>Yearly City Fund (divided by five for the library departments) </td>
     <td>370,000</td>
     <td>370,000</td>
     <td>365,000</td>
@@ -389,7 +367,7 @@ Our mission is to provide staff support for young adults’ school and interest 
    
   </tr >
   <tr>
-<td>  Programs </td>
+<td>Programs</td>
 <td> 17160 </td>
 <td> 17759 </td>
 <td> 18,300 </td>
@@ -418,7 +396,7 @@ The staff budget provides for a part time program designer, a part time computer
 According to MBLC (2022), Massachusetts law requires libraries to use 21% of their budget to buy new materials, including books. The new materials for teens include new graphic novels, new YA books, new tween books, and new tween movies as well as Overdrive ebooks and audiobooks expansion. Graphic novels and audio books are popular and meet the needs of teens with reading challenges, such as dyslexia. 
 After implementing new programs last year, yearly circulation increased by 2500 books. Ebook checkout increased by 25 percent. Over 200 teens attended our tutoring program this year, with most teens attending every week. We've had 8000 program sign-ins this year. (Many teens were repeat visitors.) We plan to add more programs to increase attendance. For our new tween art program, we expect a total of 300 attendees for the year. 
 </p>
-<img src="teenbar.jpg" alt="Teen satisfaction chart after teen art program's introduction.">
+
 
 <p>
 Surveys of teens show that patron satisfaction has increased by 22 percent on average of three programs (tutoring, gaming, and book club). Before surveys were conducted when the teens were only checking out materials or reading the library website. 
@@ -463,16 +441,16 @@ Total
 
 
 Teen and tween programs include summer reading, tutoring, online databases, tween art, teen creative writing, teen computer learning, and teen gaming. Overall supplies needed include printer paper, ink, and internet service with wifi. Adding tween programs will keep child patrons as they age to tweens, including a new Tween art program. We will also expand online programs for tweens, including book club meetings and a GED software program.</p> <p> By providing new programs, including a new art program, for tweens, we will increase the number of future teen and adult visitors. By providing services to this age group, we provide a vital service to help teens and tweens learn. By pairing new art supplies with materials the library already owns, we will increase checkouts of art books. The GED software and databases are included with our EBSCO (2022) package that the library purchased as part of the general library budget, so the cost is not included with this program. </p>
-<img src="teenpie.jpg" alt="Teen budget percentages">
+
 <p>
 After adding a tutor program, local graduation rates increased. Surveys indicated teen students felt more confident in the subject matter after attending tutoring sessions. Increasing literacy will also allow teen and tween patrons to read more advanced books. According to the Massachusetts Department of Elementary and Secondary Education, Springfield has MCAS test scores lower than the state average. The tutoring program has been providing a valuable service by helping students improve their understanding in math, science, and English.
 </p>
-<img src="mcas2021.jpg" alt="Teen budget percentages">
+
 <p>Above is a chart from the Massachusetts Department of Elementary and Secondary Education (2021) that shows the differences between Springfield MCAS English scores compared to the state average. By providing one to one and small group tutoring, the YA department can decrease this gap. The tutoring program provides five tutors, with one for each subject. (English, Math, Biology, Physics, and history.) 52-13= 39 weeks a year times $13 an hour times 5 hours a week= $12675. Having tutoring at libraries allows students to use library materials to expand their education. This program also increases the number of checkouts. Providing tutoring services also increases our value to the city by preparing teens and tweens for college or careers. When the city budget is created, showing value to the school system will be important for the overall library budget request.
  The tween art program budget is $317. The teen gaming program needs a new controller to replace a worn out controller, which costs $50 and one new game that costs $50. For the summer reading program, each teen gets their own book after completing their final reading log, up to an $11 list price value. Providing teens with their own books helps them to build at home “libraries.” From my Early Childhood Education course at HCC, I learned that children with their own books were more likely to become skilled readers.  The reading log increases circulation of books and introduces teens to new books and ebooks added to the library. There will also be snacks and a raffle on the final day to reward teens and tweens for reading books. By providing new programs for tweens, we will increase the number of future teen and adult visitors. </p> <p> By providing services to this age group, we provide a vital service to help teens and tweens learn.
 Below, is a projected number of checkouts of all materials resulting from the tween art program and expanded online programs. This includes art kits, art books, tween books, YA books, YA movies, YA ebook checkouts, and YA audiobook checkouts. The number of tween checkouts is lower than the number of teen checkouts. The largest group of checkouts for our library is children’s books. By expanding tween services, we can retain tweens as they age to teens and adults. The goal for the next five years is to increase the number of overall YA checkouts as well as the subgroup of tweens. 
 </p>
-<img src="tweencheckout.jpg" alt="Projected tween checkouts of library materials.">
+
 Digital skills for teens and tweens are needed for success with jobs, schools, and research. The $100 for computer lab components includes five sets of a computer mouse, keyboard, monitor, and headphone to use with five donated, renovated computer towers. To save money, we will repurpose existing furniture for the computers. This is separate from the overall funding because these five computers would be dedicated for teen programs, rather than general use. If no program is occurring that day, young adults can use the computers for general use. The $1000 for ten teen programs includes a gardening program, a computer programming program, a database training program, two research programs, a photography program, a nanowrimo program, a Microsoft Suite training program, and a knitting program. The cost of each program will vary based on Y.A. interest based on RSVPs. If fewer young adults attend the Microsoft Suite training, we would have more funding for seeds, soils, yarn, etc. All money would be spent on training or supplies. The $500 for movie rights and a projection kit is for streaming outside movies to comply with COVID guidelines and copyright laws. The tween art and movie nights will encourage teens and tweens to use movie and book resources. 
 
 
@@ -493,7 +471,7 @@ Digital skills for teens and tweens are needed for success with jobs, schools, a
 </div>
 <h3>Library Research:Comprehensive Literature Review of Controlled Vocabulary and Natural Language Searches </h3>
 <p> The Literature Review was an assignment to conduct research on the differences between controlled vocabulary and natural language searches. Overall, controlled language is better for professional or specialized journals and researchers, while natural vocabulary is easier to use for new users. </p>
-<button class="accordion">Click for more information  </button>
+
 <div class="panel">
 Controlled vocabularies provide advantages including precision and recall ratios from specialized journals, while natural language searches creations are cheaper, faster, and better for new users. When designing any system, user needs must be considered. A cost-benefit analysis must be done because boosting one strength can lead to a weakness in another area. Lancaster (1993) lists “recall,” “precision,” “user effort,” and “response time” as key factors for users. Recall is how many related articles are included, while precision shows how closely related results are to the search. (167-168) According to Chu (2010), the advantages of natural language are reduced cost and faster results. Another strength is how natural language systems are more compatible than controlled vocabulary systems because each controlled vocabulary has unique terms. (59-62) 
 This compatibility strength also leads to controlled vocabularies’ weaknesses including inability to deal with synonyms, homographs, syntax, and accuracy. (59-62) Controlled vocabularies, on the other hand, are stronger with synonyms, homographs, syntax, and accuracy. Words with similar meanings can be addressed using controlled vocabularies. </p> <p> Controlled vocabularies provide more accurate results, which is more important for researchers than for new users. Library databases also use controlled vocabularies because they are useful for finding accurate results and for searching for words with similar meanings. Also, libraries are organized by topic, which fits with nested properties of some controlled vocabularies. 
